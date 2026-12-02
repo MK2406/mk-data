@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120205,
- "updated": "2026-12-02",
+ "version": 2026120301,
+ "updated": "2026-12-03",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -1204,7 +1204,8 @@
  ],
  "links": {
   "feedback": "https://docs.google.com/forms/d/e/1FAIpQLScLyQPoPoFBayZ4Qh9zynDW1p6-XZT18ex3HF2xHX9-c-pYaQ/viewform?usp=pp_url&entry.84489064=%7Btext%7D",
-  "collegeCal": "https://docs.google.com/spreadsheets/d/1BZrz-BJg9XoRVbdrPwcV7SXkiieoRLYHaUKXwGHqfsI/edit"
+  "collegeCal": "https://docs.google.com/spreadsheets/d/1BZrz-BJg9XoRVbdrPwcV7SXkiieoRLYHaUKXwGHqfsI/edit",
+  "app": "https://play.google.com/store/apps/details?id=com.mohankumar.mk"
  },
  "sources": [
   "II MBA Timetable, Sem III (w.e.f. 10.08.2026)",
