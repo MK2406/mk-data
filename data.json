@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120203,
+ "version": 2026120204,
  "updated": "2026-12-02",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -1189,6 +1189,17 @@
      "imba"
     ]
    }
+  },
+  {
+   "id": "amx67l90j",
+   "t": "MK is on Google Play for everyone 🎉",
+   "b": "Exam tomorrow? MK shows your hall, row and seat on the home screen and stays silent during your exam.\nAttendance with the maths done, timetable with class reminders, CA marks, mess menu and token booking. Free, no ads, your data stays on your phone. Made by a student · Unofficial.\nPass it on to your class 🙌",
+   "to": "Everyone",
+   "date": "2026-12-02",
+   "link": "https://play.google.com/store/apps/details?id=com.mohankumar.mk",
+   "btn": "Open",
+   "until": "2026-12-20",
+   "pin": true
   }
  ],
  "links": {
