@@ -75,7 +75,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 function hm(t){var p=String(t).split(":"),h=+p[0],m=p[1];return (h%12||12)+(m!=="00"?":"+m:"")+(h<12?" am":" pm")}
 function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 fetch("data.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(o){
- if(o.app&&o.app.live){var p=$("play");p.removeAttribute("aria-disabled");$("playT").textContent="Get it on Google Play"}else{$("getS").textContent="MK opens to everyone on Google Play soon."}
+ if(o.live===true||(o.app&&typeof o.app==="object"&&o.app.live)){var p=$("play");p.removeAttribute("aria-disabled");$("playT").textContent="Get it on Google Play"}else{$("getS").textContent="MK opens to everyone on Google Play soon."}
  var M=o.mess||{},meals=M.meals||[],menu=M.menu||{},cur=DAYS[new Date().getDay()],NI=M.north&&M.north.menu?M.north:null,side="south";
  function kd(){$("messK").innerHTML=[["south","South Indian"],["north","North Indian"]].map(function(x){return '<button aria-pressed="'+(x[0]===side)+'" data-k="'+x[0]+'">'+x[1]+'</button>'}).join("")}
  if(NI){$("messK").hidden=false;kd();$("messK").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;side=b.dataset.k;menu=side==="north"?NI.menu:(M.menu||{});kd();day(cur)});$("messS").textContent="This week, from the hostel's South Indian and North Indian messes."}
