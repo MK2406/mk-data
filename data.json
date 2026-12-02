@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026112604,
- "updated": "2026-11-26",
+ "version": 2026120201,
+ "updated": "2026-12-02",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -576,9 +576,19 @@
   },
   {
    "id": "c202612091",
-   "date": "2026-12-09",
+   "date": "2026-12-07",
    "t": "Semester IV classes begin",
-   "cat": "key"
+   "cat": "key",
+   "upd": "Moved from 9 Dec",
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   }
   },
   {
    "id": "c202612171",
@@ -749,7 +759,7 @@
     "k": "breakfast",
     "l": "Breakfast",
     "s": "07:30",
-    "e": "09:30"
+    "e": "10:00"
    },
    {
     "k": "lunch",
@@ -761,7 +771,7 @@
     "k": "snacks",
     "l": "Snacks",
     "s": "15:30",
-    "e": "16:30"
+    "e": "17:30"
    },
    {
     "k": "dinner",
