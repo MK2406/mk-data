@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120301,
+ "version": 2026120302,
  "updated": "2026-12-03",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -1217,5 +1217,475 @@
   "latest": 20,
   "name": "1.0.20"
  },
- "live": true
+ "live": true,
+ "catalog": [
+  {
+   "code": "24GM11",
+   "prog": "mba",
+   "sem": 1,
+   "short": "MCOB",
+   "title": "Management Concepts and Organizational Behaviour",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM12",
+   "prog": "mba",
+   "sem": 1,
+   "short": "EDM",
+   "title": "Economics for Decision Making",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM13",
+   "prog": "mba",
+   "sem": 1,
+   "short": "ADM",
+   "title": "Accounting for Decision Making",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM14",
+   "prog": "mba",
+   "sem": 1,
+   "short": "BS",
+   "title": "Business Statistics",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM15",
+   "prog": "mba",
+   "sem": 1,
+   "short": "MC",
+   "title": "Managerial Communication",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM16",
+   "prog": "mba",
+   "sem": 1,
+   "short": "SSA",
+   "title": "Spreadsheet Applications",
+   "cr": 2,
+   "type": "Core"
+  },
+  {
+   "code": "24GM17",
+   "prog": "mba",
+   "sem": 1,
+   "short": "TEAM",
+   "title": "Transformative Engagement Activities for Managers",
+   "cr": 2,
+   "type": "Core"
+  },
+  {
+   "code": "24GM18",
+   "prog": "mba",
+   "sem": 1,
+   "short": "SSM",
+   "title": "Social Sensitization for Managers",
+   "cr": 2,
+   "type": "Core"
+  },
+  {
+   "code": "24GM19",
+   "prog": "mba",
+   "sem": 1,
+   "short": "LA",
+   "title": "Legal Aspects of Business",
+   "cr": 2,
+   "type": "Core"
+  },
+  {
+   "code": "24GM20",
+   "prog": "mba",
+   "sem": 2,
+   "short": "FM",
+   "title": "Financial Management",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM21",
+   "prog": "mba",
+   "sem": 2,
+   "short": "HRM",
+   "title": "Human Resource Management",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM22",
+   "prog": "mba",
+   "sem": 2,
+   "short": "MM",
+   "title": "Marketing Management",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM23",
+   "prog": "mba",
+   "sem": 2,
+   "short": "OM",
+   "title": "Operations Management",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM24",
+   "prog": "mba",
+   "sem": 2,
+   "short": "BA",
+   "title": "Business Analytics",
+   "cr": 4,
+   "type": "Core"
+  },
+  {
+   "code": "24GM25",
+   "prog": "mba",
+   "sem": 2,
+   "short": "RM",
+   "title": "Research Methods",
+   "cr": 3,
+   "type": "Core"
+  },
+  {
+   "code": "24GM26",
+   "prog": "mba",
+   "sem": 2,
+   "short": "DV",
+   "title": "Data Visualization",
+   "cr": 1,
+   "type": "Module"
+  },
+  {
+   "code": "24GM27",
+   "prog": "mba",
+   "sem": 2,
+   "short": "GIP",
+   "title": "Global Immersion Program",
+   "cr": 1,
+   "type": "Core"
+  },
+  {
+   "code": "24GM28",
+   "prog": "mba",
+   "sem": 2,
+   "short": "BIP",
+   "title": "Business Immersion",
+   "cr": 1,
+   "type": "Core"
+  },
+  {
+   "code": "24GM29",
+   "prog": "mba",
+   "sem": 2,
+   "short": "GAI",
+   "title": "Generative AI for Managers",
+   "cr": 2,
+   "type": "Module"
+  },
+  {
+   "code": "24GA03",
+   "prog": "mba",
+   "sem": 3,
+   "short": "IAPM",
+   "title": "Investment Analysis & Portfolio Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GA04",
+   "prog": "mba",
+   "sem": 3,
+   "short": "FD",
+   "title": "Financial Derivatives",
+   "type": "Elective"
+  },
+  {
+   "code": "24VA04",
+   "prog": "mba",
+   "sem": 3,
+   "short": "MFS",
+   "title": "Marketing of Financial Services",
+   "type": "Elective"
+  },
+  {
+   "code": "24GA02",
+   "prog": "mba",
+   "sem": 3,
+   "short": "FS",
+   "title": "Financial Services",
+   "type": "Elective"
+  },
+  {
+   "code": "24GC09",
+   "prog": "mba",
+   "sem": 3,
+   "short": "SMD",
+   "title": "Sales & Market Development",
+   "type": "Elective"
+  },
+  {
+   "code": "24GC03",
+   "prog": "mba",
+   "sem": 3,
+   "short": "CRM",
+   "title": "Customer Relationship Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GC02",
+   "prog": "mba",
+   "sem": 3,
+   "short": "CBB",
+   "title": "Consumer and Buyer Behaviour",
+   "type": "Elective"
+  },
+  {
+   "code": "24VC05",
+   "prog": "mba",
+   "sem": 3,
+   "short": "MT",
+   "title": "Martech",
+   "type": "Elective"
+  },
+  {
+   "code": "24GB10",
+   "prog": "mba",
+   "sem": 3,
+   "short": "TAM",
+   "title": "Talent Acquisition & Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GB06",
+   "prog": "mba",
+   "sem": 3,
+   "short": "L&D",
+   "title": "Learning & Development",
+   "type": "Elective"
+  },
+  {
+   "code": "24VB03",
+   "prog": "mba",
+   "sem": 3,
+   "short": "DTHR",
+   "title": "Digital Transformation in HR",
+   "type": "Elective"
+  },
+  {
+   "code": "24GB04",
+   "prog": "mba",
+   "sem": 3,
+   "short": "LLIR",
+   "title": "Labour Legislation & Industrial Relations",
+   "type": "Elective"
+  },
+  {
+   "code": "24GD03",
+   "prog": "mba",
+   "sem": 3,
+   "short": "PM",
+   "title": "Project Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24VD01",
+   "prog": "mba",
+   "sem": 3,
+   "short": "SS",
+   "title": "Six Sigma",
+   "type": "Elective"
+  },
+  {
+   "code": "24GD01",
+   "prog": "mba",
+   "sem": 3,
+   "short": "TQM",
+   "title": "Total Quality Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GD02",
+   "prog": "mba",
+   "sem": 3,
+   "short": "SCM",
+   "title": "Supply Chain Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GE04",
+   "prog": "mba",
+   "sem": 3,
+   "short": "PA",
+   "title": "Predictive Analytics",
+   "type": "Elective"
+  },
+  {
+   "code": "24GM32",
+   "prog": "mba",
+   "sem": 3,
+   "short": "SM",
+   "title": "Strategic Management",
+   "type": "Core"
+  },
+  {
+   "code": "24GM33",
+   "prog": "mba",
+   "sem": 3,
+   "short": "BRS",
+   "title": "Board Room Simulation",
+   "type": "Core"
+  },
+  {
+   "code": "24GM34",
+   "prog": "mba",
+   "sem": 3,
+   "short": "PROJ",
+   "title": "Project Work (Phase I)",
+   "type": "Core"
+  },
+  {
+   "code": "24GM31",
+   "prog": "mba",
+   "sem": 3,
+   "short": "SI",
+   "title": "Summer Internship",
+   "type": "Core"
+  },
+  {
+   "code": "24GM35",
+   "prog": "mba",
+   "sem": 3,
+   "short": "AC",
+   "title": "Universal Human Values (Audit Course III)",
+   "type": "Core"
+  },
+  {
+   "code": "24Q024",
+   "prog": "mba",
+   "sem": 3,
+   "short": "AIP",
+   "type": "Open elective"
+  },
+  {
+   "code": "24Q017",
+   "prog": "mba",
+   "sem": 3,
+   "short": "PMS",
+   "type": "Open elective"
+  },
+  {
+   "code": "24Q023",
+   "prog": "mba",
+   "sem": 3,
+   "short": "MSI",
+   "type": "Open elective"
+  },
+  {
+   "code": "24VB01",
+   "prog": "mba",
+   "sem": 3,
+   "short": "EI",
+   "type": "Elective"
+  },
+  {
+   "code": "24GB08",
+   "prog": "mba",
+   "sem": 3,
+   "short": "PFM",
+   "title": "Performance Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GW12",
+   "prog": "wmse",
+   "sem": 1,
+   "short": "MSB",
+   "type": "Core"
+  },
+  {
+   "code": "24GW13",
+   "prog": "wmse",
+   "sem": 1,
+   "short": "OM",
+   "title": "Operations Management",
+   "type": "Core"
+  },
+  {
+   "code": "24GW14",
+   "prog": "wmse",
+   "sem": 1,
+   "short": "AM",
+   "title": "Accounting for Managers",
+   "type": "Core"
+  },
+  {
+   "code": "24GW15",
+   "prog": "wmse",
+   "sem": 1,
+   "short": "WD",
+   "title": "Workplace Dynamics",
+   "type": "Core"
+  },
+  {
+   "code": "24GW21",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "FDM",
+   "title": "Financial Decision Making",
+   "type": "Core"
+  },
+  {
+   "code": "24GW22",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "HRM",
+   "title": "Human Resource Management",
+   "type": "Core"
+  },
+  {
+   "code": "24GW23",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "EDM",
+   "title": "Economics for Decision Making",
+   "type": "Core"
+  },
+  {
+   "code": "24GW24",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "RM",
+   "title": "Research Methods",
+   "type": "Core"
+  },
+  {
+   "code": "24GW32",
+   "prog": "wmse",
+   "sem": 3,
+   "short": "BA",
+   "title": "Business Analytics",
+   "type": "Core"
+  },
+  {
+   "code": "24GW33",
+   "prog": "wmse",
+   "sem": 3,
+   "short": "LFS",
+   "type": "Core"
+  },
+  {
+   "code": "24GW34",
+   "prog": "wmse",
+   "sem": 3,
+   "short": "SSCM",
+   "type": "Core"
+  }
+ ]
 }
