@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120401,
+ "version": 2026120402,
  "updated": "2026-12-04",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -1538,6 +1538,336 @@
     "Banana variety depends on stock.",
     "If groceries aren't available, the regular menu can't be followed. After 8:30 pm, if a listed item isn't available, noodles are provided."
    ]
+  },
+  "north": {
+   "label": "North Indian",
+   "daily": {
+    "breakfast": [
+     "Tea",
+     "Coffee",
+     "Milk",
+     "Bread toast",
+     "Butter",
+     "Jam"
+    ],
+    "dinner": [
+     "Banana (1)"
+    ]
+   },
+   "menu": {
+    "Monday": {
+     "breakfast": [
+      "Cabbage paratha",
+      "Choley",
+      "Suji halwa",
+      "Curd",
+      "Daliya",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Patta gobi aloo",
+      "Dal",
+      "Rice",
+      "Salad",
+      "Papad",
+      "*Omelette",
+      "Roti",
+      "Salad raitha",
+      "Lemon juice"
+     ],
+     "snacks": [
+      "Chat papdi",
+      "Ginger tea",
+      "Coffee",
+      "Milk"
+     ],
+     "dinner": [
+      "Romali roti",
+      "Mixed veg salna",
+      "Salad raitha",
+      "Kheer",
+      "*Egg curry",
+      "Plain rice",
+      "Dal"
+     ]
+    },
+    "Tuesday": {
+     "breakfast": [
+      "Plain paratha",
+      "Daliya",
+      "Poha",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Kashmiri channa",
+      "Dal tadka",
+      "Puri",
+      "Rice",
+      "Salad",
+      "Sweet",
+      "Papad",
+      "*Boiled egg",
+      "Butter milk"
+     ],
+     "snacks": [
+      "Sweet corn",
+      "Tea",
+      "Coffee",
+      "Milk"
+     ],
+     "dinner": [
+      "Tandoori roti",
+      "Mattar paneer",
+      "*Chilli gobi",
+      "Rice",
+      "Dal tadka"
+     ]
+    },
+    "Wednesday": {
+     "breakfast": [
+      "Aata / channa halwa",
+      "Poha",
+      "Onion paratha",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Aloo gobi",
+      "Plain paratha",
+      "Channa dal",
+      "Salad",
+      "*Omelette",
+      "Salad raitha",
+      "Rice"
+     ],
+     "snacks": [
+      "Cutlet (1)",
+      "Tea",
+      "Milk",
+      "Sukku coffee"
+     ],
+     "dinner": [
+      "Naan",
+      "Palak paneer",
+      "Raitha",
+      "*Butter chicken",
+      "Rice",
+      "Dal tadka"
+     ]
+    },
+    "Thursday": {
+     "breakfast": [
+      "Onion paratha",
+      "Curd",
+      "Daliya",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Roti",
+      "Rice",
+      "Dhal makhni",
+      "Bottleguard sabzi",
+      "Salad",
+      "*Half fry egg",
+      "Salt lassi",
+      "Brinjal fry",
+      "Ice cream"
+     ],
+     "snacks": [
+      "Aloo samosa (1)",
+      "Tea",
+      "Milk",
+      "Coffee"
+     ],
+     "dinner": [
+      "Choley kulcha",
+      "Chilli paneer",
+      "*Egg curry",
+      "Carrot halwa",
+      "Dal tadka",
+      "Rice"
+     ]
+    },
+    "Friday": {
+     "breakfast": [
+      "Plain paratha",
+      "Choley",
+      "Daliya",
+      "Curd",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Roti",
+      "Chhota nutry aloo",
+      "Raitha",
+      "Rice",
+      "Salad",
+      "*Omelette",
+      "Lemon juice"
+     ],
+     "snacks": [
+      "Veg puff (1)",
+      "Tea",
+      "Milk",
+      "Coffee"
+     ],
+     "dinner": [
+      "Tandoori roti",
+      "Raitha",
+      "Rice",
+      "Paneer makhna",
+      "*Chicken dou pyaaza",
+      "*Omelette",
+      "Gulab jamun"
+     ]
+    },
+    "Saturday": {
+     "breakfast": [
+      "Roti",
+      "Bun maska",
+      "Daliya",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Veg biriyani",
+      "Rice",
+      "Dal",
+      "Salt lassi",
+      "*Omelette",
+      "Kaala channa",
+      "Plain paratha",
+      "Raitha"
+     ],
+     "snacks": [
+      "Pakoda / bajji",
+      "Tea",
+      "Coffee",
+      "Milk"
+     ],
+     "dinner": [
+      "Dry gobi tamatar",
+      "Dal tadka",
+      "Bread halwa",
+      "Papad",
+      "Rice"
+     ]
+    },
+    "Sunday": {
+     "breakfast": [
+      "Aloo paratha & tamatar chutney",
+      "Choley",
+      "Curd",
+      "Daliya",
+      "*Boiled egg"
+     ],
+     "lunch": [
+      "Tandoori roti",
+      "Rice",
+      "Aloo capsicum",
+      "Paneer kurma",
+      "Salad",
+      "Raitha",
+      "*Boiled egg",
+      "*Schezhwan chicken"
+     ],
+     "snacks": [
+      "Groundnut salad",
+      "Tea",
+      "Coffee",
+      "Milk"
+     ],
+     "dinner": [
+      "Naan",
+      "Dal tadka",
+      "Raitha",
+      "Rice",
+      "*Egg curry",
+      "Moong dal halwa"
+     ]
+    }
+   },
+   "specials": {
+    "Tuesday": {
+     "meal": "lunch",
+     "item": "Sweet",
+     "label": "Sweet"
+    },
+    "Wednesday": {
+     "meal": "dinner",
+     "item": "Butter chicken",
+     "label": "Butter chicken"
+    },
+    "Thursday": {
+     "meal": "lunch",
+     "item": "Ice cream",
+     "label": "Ice cream"
+    },
+    "Sunday": {
+     "meal": "lunch",
+     "item": "Schezhwan chicken",
+     "label": "Schezhwan chicken"
+    }
+   },
+   "tokens": [
+    {
+     "name": "Boiled egg",
+     "icon": "egg",
+     "match": [
+      "boiled egg"
+     ]
+    },
+    {
+     "name": "Omelette",
+     "icon": "omelette",
+     "match": [
+      "omelette"
+     ]
+    },
+    {
+     "name": "Half fry egg",
+     "icon": "eggHalf",
+     "match": [
+      "half fry"
+     ]
+    },
+    {
+     "name": "Egg curry",
+     "icon": "gravy",
+     "match": [
+      "egg curry"
+     ]
+    },
+    {
+     "name": "Butter chicken",
+     "icon": "chicken",
+     "match": [
+      "butter chicken"
+     ]
+    },
+    {
+     "name": "Chicken",
+     "icon": "chicken",
+     "match": [
+      "schezhwan chicken",
+      "dou pyaaza",
+      "do pyaza"
+     ]
+    },
+    {
+     "name": "Chilli gobi",
+     "icon": "chilli",
+     "match": [
+      "chilli gobi",
+      "gobi chilli"
+     ]
+    }
+   ],
+   "notes": [
+    "Give your feedback to the mess supervisor. The menu can change depending on stock in store.",
+    "Egg, chicken and chilli gobi are given on token basis.",
+    "Banana on alternate days: karpuravalli, poovan, morris or red banana, depending on stock.",
+    "If groceries aren't available, the regular menu can't be followed. After 8:30 pm, if a listed item isn't available, noodles are given. If egg items aren't available, omelette is given."
+   ],
+   "from": "2025-11-01"
   }
  },
  "announcements": [
