@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120402,
+ "version": 2026120403,
  "updated": "2026-12-04",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -829,6 +829,8 @@
      "Milk"
     ],
     "dinner": [
+     "Parotta",
+     "Rumali roti",
      "Mushroom fried rice",
      "Tamarind rice",
      "*Boiled egg",
