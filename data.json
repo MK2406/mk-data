@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120406,
- "updated": "2026-12-04",
+ "version": 2026120501,
+ "updated": "2026-12-05",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -749,6 +749,17 @@
    "date": "2027-05-15",
    "t": "Graduation Day",
    "cat": "key"
+  },
+  {
+   "date": "2026-12-07",
+   "t": "Semester II classes begin",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ]
+   },
+   "id": "c20261207mxa85tfjk83"
   }
  ],
  "mess": {
@@ -2076,8 +2087,8 @@
    "code": "24GM27",
    "prog": "mba",
    "sem": 2,
-   "short": "GIP",
-   "title": "Global Immersion Program",
+   "short": "BIP",
+   "title": "Business Immersion Project",
    "cr": 1,
    "type": "Core"
   },
@@ -2085,8 +2096,8 @@
    "code": "24GM28",
    "prog": "mba",
    "sem": 2,
-   "short": "BIP",
-   "title": "Business Immersion",
+   "short": "GIP",
+   "title": "Global Immersion Project",
    "cr": 1,
    "type": "Core"
   },
@@ -2395,6 +2406,1424 @@
    "sem": 3,
    "short": "SSCM",
    "type": "Core"
+  },
+  {
+   "code": "24GM41",
+   "prog": "mba",
+   "sem": 4,
+   "short": "ENVC",
+   "title": "Entrepreneurship & New Venture Creation",
+   "type": "Core"
+  },
+  {
+   "code": "24VA02",
+   "prog": "mba",
+   "sem": 4,
+   "short": "SFII",
+   "title": "Sustainable Finance & Impact Investing",
+   "type": "Elective"
+  },
+  {
+   "code": "24VC02",
+   "prog": "mba",
+   "sem": 4,
+   "short": "EM",
+   "title": "Event Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24VD04",
+   "prog": "mba",
+   "sem": 4,
+   "short": "I-5.0",
+   "title": "Industry 5.0",
+   "type": "Elective"
+  },
+  {
+   "code": "24VE04",
+   "prog": "mba",
+   "sem": 4,
+   "short": "DT",
+   "title": "Digital Twin",
+   "type": "Elective"
+  },
+  {
+   "code": "24GA10",
+   "prog": "mba",
+   "sem": 4,
+   "short": "BT",
+   "title": "Business Taxation",
+   "type": "Elective"
+  },
+  {
+   "code": "24GA06",
+   "prog": "mba",
+   "sem": 4,
+   "short": "FM",
+   "title": "Financial Modelling",
+   "type": "Elective"
+  },
+  {
+   "code": "24GA07",
+   "prog": "mba",
+   "sem": 4,
+   "short": "PAF",
+   "title": "Project Appraisal and Finance",
+   "type": "Elective"
+  },
+  {
+   "code": "24GB01",
+   "prog": "mba",
+   "sem": 4,
+   "short": "C&BM",
+   "title": "Compensation & Benefits Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GC01",
+   "prog": "mba",
+   "sem": 4,
+   "short": "BM",
+   "title": "Brand Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GC11",
+   "prog": "mba",
+   "sem": 4,
+   "short": "MM",
+   "title": "Marketing Metrics",
+   "type": "Elective"
+  },
+  {
+   "code": "24GC04",
+   "prog": "mba",
+   "sem": 4,
+   "short": "DM",
+   "title": "Digital Marketing",
+   "type": "Elective"
+  },
+  {
+   "code": "24GD07",
+   "prog": "mba",
+   "sem": 4,
+   "short": "LM",
+   "title": "Lean Management",
+   "type": "Elective"
+  },
+  {
+   "code": "24GD08",
+   "prog": "mba",
+   "sem": 4,
+   "short": "OMS",
+   "title": "Operations Modeling & Simulation",
+   "type": "Elective"
+  },
+  {
+   "code": "24GE08",
+   "prog": "mba",
+   "sem": 4,
+   "short": "NLP",
+   "title": "Natural Language Processing",
+   "type": "Elective"
+  },
+  {
+   "code": "24GW28",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "GAI",
+   "title": "Generative AI for Managers",
+   "type": "Module"
+  },
+  {
+   "code": "24GW25",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "MC",
+   "title": "Managerial Communication",
+   "type": "Core"
+  },
+  {
+   "code": "24GW26",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "SSA",
+   "title": "Spreadsheet Applications",
+   "type": "Core"
+  },
+  {
+   "code": "24GW27",
+   "prog": "wmse",
+   "sem": 2,
+   "short": "FEII",
+   "title": "Field Experience II",
+   "type": "Core"
+  },
+  {
+   "code": "24GW41",
+   "prog": "wmse",
+   "sem": 4,
+   "short": "BSS",
+   "title": "Business Strategies for Sustainability",
+   "type": "Core"
+  },
+  {
+   "code": "24GW42",
+   "prog": "wmse",
+   "sem": 4,
+   "short": "NVCE",
+   "title": "New Venture Creation and Social Entrepreneurship",
+   "type": "Core"
+  },
+  {
+   "code": "24GW43",
+   "prog": "wmse",
+   "sem": 4,
+   "short": "DT",
+   "title": "Design Thinking",
+   "type": "Core"
+  },
+  {
+   "code": "24GW44",
+   "prog": "wmse",
+   "sem": 4,
+   "short": "BP",
+   "title": "Business Plan",
+   "type": "Core"
   }
- ]
+ ],
+ "tt": {
+  "mba1": {
+   "y": 1,
+   "p": "mba",
+   "label": "I MBA · Sem II",
+   "start": "2026-12-07",
+   "reg": "2026-12-23",
+   "full": 8,
+   "batches": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "courses": {
+    "FM": {
+     "c": "24GM20",
+     "n": "Financial Management",
+     "f": {
+      "A": "Dr Shreenivasan",
+      "B": "Dr Nithya",
+      "C": "Dr Shreenivasan",
+      "D": "Dr J Nancy Christina"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "HRM": {
+     "c": "24GM21",
+     "n": "Human Resource Management",
+     "f": {
+      "A": "Dr Ram Kumar",
+      "B": "Dr M Kirupa Pryadarshini",
+      "C": "Dr Firdaus Bashir",
+      "D": "Dr R Indumathy"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "MM": {
+     "c": "24GM22",
+     "n": "Marketing Management",
+     "f": {
+      "A": "Dr Shirly",
+      "B": "Dr T Priyanga",
+      "C": "Dr Venkatalakshmi R",
+      "D": "Dr Shirly"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "OM": {
+     "c": "24GM23",
+     "n": "Operations Management",
+     "f": {
+      "A": "Dr V Harish",
+      "B": "Mr V Imayavendan",
+      "C": "Dr A Sandhya",
+      "D": "Mr V Imayavendan"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "BA": {
+     "c": "24GM24",
+     "n": "Business Analytics",
+     "f": {
+      "A": "Dr R Sujatha",
+      "B": "Dr B Uma Maheswari",
+      "C": "Dr Rathimala Kannan",
+      "D": "Ms Kalaiarasi"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "RM": {
+     "c": "24GM25",
+     "n": "Research Methods",
+     "f": {
+      "A": "Dr J Sekkizhar",
+      "B": "Dr J Nancy Christina",
+      "C": "Dr Sangama",
+      "D": "Ms C Dhanya"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "BIP": {
+     "c": "24GM27",
+     "n": "Business Immersion Project",
+     "f": {
+      "A": "Dr Sangama",
+      "B": "Dr Udaykumar",
+      "C": "Ms Dhanya",
+      "D": "Dr Kanagathara"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "GIP": {
+     "c": "24GM28",
+     "n": "Global Immersion Project",
+     "f": {
+      "A": "Dr D Susana",
+      "B": "Dr V Srividya",
+      "C": "Dr D Susana",
+      "D": "Dr V Srividya"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "DV": {
+     "c": "24GM26",
+     "n": "Data Visualization",
+     "f": {
+      "A": "Dr M Ganeshwari",
+      "B": "Dr M Ganeshwari",
+      "C": "Mr Sathish",
+      "D": "Dr A Sandhya"
+     },
+     "r": {
+      "A": "101",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "GAI": {
+     "c": "24GM29",
+     "n": "Generative AI for Managers",
+     "f": {
+      "A": "Dr Rathimala Kannan",
+      "B": "Dr Chenna Upendra Madduri",
+      "C": "Dr Chenna Upendra Madduri",
+      "D": "Ms Kalaiarasi"
+     },
+     "r": {
+      "A": "Computer Lab",
+      "B": "109",
+      "C": "401",
+      "D": "405"
+     }
+    },
+    "SPORTS": {
+     "n": "Sports"
+    },
+    "CLUB": {
+     "n": "Club activities"
+    }
+   },
+   "mods": [
+    {
+     "d": "2026-12-07",
+     "s": {
+      "A": "DV",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-08",
+     "s": {
+      "A": "DV",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-09",
+     "s": {
+      "A": "DV",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-10",
+     "s": {
+      "A": "GAI",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-11",
+     "s": {
+      "A": "DV",
+      "B": "GAI",
+      "C": "DV",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-14",
+     "s": {
+      "A": "DV",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-15",
+     "s": {
+      "A": "GAI",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-16",
+     "s": {
+      "A": "GAI",
+      "B": "GAI",
+      "C": "GAI/AN",
+      "D": "GAI"
+     }
+    },
+    {
+     "d": "2026-12-17",
+     "s": {
+      "A": "GAI",
+      "B": "DV",
+      "C": "GAI/AN",
+      "D": "DV"
+     }
+    },
+    {
+     "d": "2026-12-18",
+     "s": {
+      "A": "GAI",
+      "B": "DV",
+      "C": "DV",
+      "D": "DV"
+     }
+    },
+    {
+     "d": "2026-12-19",
+     "s": {
+      "A": "GAI",
+      "B": "DV",
+      "C": "DV",
+      "D": "DV"
+     }
+    },
+    {
+     "d": "2026-12-21",
+     "s": {
+      "A": "GAI",
+      "B": "DV",
+      "C": "DV",
+      "D": "DV"
+     }
+    },
+    {
+     "d": "2026-12-22",
+     "s": {
+      "A": "GAI",
+      "B": "DV",
+      "C": "DV",
+      "D": "DV"
+     }
+    }
+   ],
+   "week": {
+    "1": [
+     [
+      1,
+      2,
+      {
+       "A": "FM",
+       "B": "FM",
+       "C": "HRM",
+       "D": "HRM"
+      }
+     ],
+     [
+      3,
+      4,
+      {
+       "A": "OM",
+       "B": "OM",
+       "C": "MM",
+       "D": "MM"
+      }
+     ],
+     [
+      5,
+      6,
+      {
+       "A": "BA",
+       "B": "BIP",
+       "C": "BIP",
+       "D": "BIP"
+      }
+     ],
+     [
+      7,
+      7,
+      {
+       "A": "SPORTS",
+       "B": "BIP",
+       "C": "BIP",
+       "D": "BIP"
+      }
+     ]
+    ],
+    "2": [
+     [
+      1,
+      2,
+      {
+       "A": "OM",
+       "B": "OM",
+       "C": "MM",
+       "D": "MM"
+      }
+     ],
+     [
+      3,
+      4,
+      {
+       "A": "BA",
+       "B": "BA",
+       "C": "FM",
+       "D": "FM"
+      }
+     ],
+     [
+      5,
+      6,
+      {
+       "A": "BIP",
+       "B": "BIP",
+       "C": "BA",
+       "D": "BIP"
+      }
+     ],
+     [
+      7,
+      7,
+      {
+       "A": "BIP",
+       "B": "BIP",
+       "C": "SPORTS",
+       "D": "BIP"
+      }
+     ]
+    ],
+    "3": [
+     [
+      1,
+      2,
+      {
+       "A": "MM",
+       "B": "MM",
+       "C": "BA",
+       "D": "BA"
+      }
+     ],
+     [
+      3,
+      4,
+      {
+       "A": "HRM",
+       "B": "HRM",
+       "C": "OM",
+       "D": "RM"
+      }
+     ],
+     [
+      5,
+      6,
+      {
+       "A": "BIP",
+       "B": "BA",
+       "C": "BIP",
+       "D": "BIP"
+      }
+     ],
+     [
+      7,
+      7,
+      {
+       "A": "BIP",
+       "B": "SPORTS",
+       "C": "BIP",
+       "D": "BIP"
+      }
+     ]
+    ],
+    "4": [
+     [
+      1,
+      2,
+      {
+       "A": "HRM",
+       "B": "HRM",
+       "C": "FM",
+       "D": "FM"
+      }
+     ],
+     [
+      3,
+      4,
+      {
+       "A": "MM",
+       "B": "FM",
+       "C": "HRM",
+       "D": "OM"
+      }
+     ],
+     [
+      5,
+      5,
+      {
+       "A": "RM",
+       "B": "RM",
+       "C": "RM",
+       "D": "RM"
+      }
+     ],
+     [
+      6,
+      7,
+      {
+       "A": "CLUB",
+       "B": "CLUB",
+       "C": "CLUB",
+       "D": "CLUB"
+      }
+     ]
+    ],
+    "5": [
+     [
+      1,
+      2,
+      {
+       "A": "RM",
+       "B": "RM",
+       "C": "OM",
+       "D": "OM"
+      }
+     ],
+     [
+      3,
+      4,
+      {
+       "A": "FM",
+       "B": "MM",
+       "C": "RM",
+       "D": "HRM"
+      }
+     ],
+     [
+      5,
+      6,
+      {
+       "A": "BIP",
+       "B": "BIP",
+       "C": "BIP",
+       "D": "BA"
+      }
+     ],
+     [
+      7,
+      7,
+      {
+       "A": "BIP",
+       "B": "BIP",
+       "C": "BIP",
+       "D": "SPORTS"
+      }
+     ]
+    ],
+    "6": [
+     [
+      1,
+      4,
+      {
+       "A": "BIP",
+       "B": "BIP",
+       "C": "BIP",
+       "D": "BIP"
+      }
+     ],
+     [
+      5,
+      7,
+      {
+       "A": "BIP",
+       "B": "BIP",
+       "C": "BIP",
+       "D": "BIP"
+      }
+     ]
+    ]
+   }
+  },
+  "mba2": {
+   "y": 2,
+   "p": "mba",
+   "label": "II MBA · Sem IV",
+   "start": "2026-12-07",
+   "reg": "2026-12-21",
+   "full": 8,
+   "batches": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "courses": {
+    "ENVC": {
+     "c": "24GM41",
+     "n": "Entrepreneurship & New Venture Creation",
+     "f": {
+      "A": "Dr M Vijaya Vardhan",
+      "B": "Dr A Sandhya",
+      "C": "Dr S Aruna Prabha",
+      "D": "Dr Shreenivasan"
+     },
+     "r": {
+      "A": "001",
+      "B": "007",
+      "C": "411",
+      "D": "511"
+     }
+    },
+    "SFII": {
+     "c": "24VA02",
+     "n": "Sustainable Finance & Impact Investing",
+     "f": "Dr Sreeanandan / Dr S Arunaprabha",
+     "r": "511"
+    },
+    "EIM": {
+     "c": "24VB01",
+     "n": "Emotional Intelligence for Managers",
+     "f": "Dr R Deepa",
+     "r": "412"
+    },
+    "EM": {
+     "c": "24VC02",
+     "n": "Event Management",
+     "f": "Dr T Priyanga",
+     "r": "411"
+    },
+    "I-5.0": {
+     "c": "24VD04",
+     "n": "Industry 5.0",
+     "f": "Dr Ganesh Kumar",
+     "r": "007"
+    },
+    "DT": {
+     "c": "24VE04",
+     "n": "Digital Twin",
+     "f": "Dr R Venkatalakshmi",
+     "r": "001"
+    },
+    "BT": {
+     "c": "24GA10",
+     "n": "Business Taxation",
+     "f": "Dr M Ganeshwari",
+     "r": "007"
+    },
+    "FM": {
+     "c": "24GA06",
+     "n": "Financial Modelling",
+     "f": "Dr J Ravi Shankar / Mr G Kangasabapathy",
+     "r": "Trading Lab / 001",
+     "sec": 2
+    },
+    "PAF": {
+     "c": "24GA07",
+     "n": "Project Appraisal and Finance",
+     "f": "Dr Nithya",
+     "r": "Trading Lab",
+     "sec": 2
+    },
+    "C&BM": {
+     "c": "24GB01",
+     "n": "Compensation & Benefits Management",
+     "f": "Dr R Deepa",
+     "r": "007"
+    },
+    "PM": {
+     "c": "24GB08",
+     "n": "Performance Management",
+     "f": "Dr R Indumathy",
+     "r": "001",
+     "short": "PFM"
+    },
+    "BM": {
+     "c": "24GC01",
+     "n": "Brand Management",
+     "f": "Dr K Arul Rajan",
+     "r": "007"
+    },
+    "MM": {
+     "c": "24GC11",
+     "n": "Marketing Metrics",
+     "f": "Dr R Chitra",
+     "r": "001",
+     "sec": 2
+    },
+    "DM": {
+     "c": "24GC04",
+     "n": "Digital Marketing",
+     "f": "Dr S Narendra Rathnaraj",
+     "r": "411",
+     "sec": 2
+    },
+    "LM": {
+     "c": "24GD07",
+     "n": "Lean Management",
+     "f": "Dr V Harish",
+     "r": "411",
+     "sec": 2
+    },
+    "OMS": {
+     "c": "24GD08",
+     "n": "Operations Modeling & Simulation",
+     "f": "Dr J Sekkizhar",
+     "r": "007"
+    },
+    "NLP": {
+     "c": "24GE08",
+     "n": "Natural Language Processing",
+     "f": "Dr Rathimala Kannan",
+     "r": "Computer Lab"
+    },
+    "PROJECT": {
+     "n": "Project"
+    }
+   },
+   "mods": [
+    {
+     "d": "2026-12-07",
+     "s": "ENVC"
+    },
+    {
+     "d": "2026-12-08",
+     "s": "ENVC"
+    },
+    {
+     "d": "2026-12-09",
+     "s": "ENVC"
+    },
+    {
+     "d": "2026-12-10",
+     "s": "ENVC"
+    },
+    {
+     "d": "2026-12-11",
+     "s": "ENVC"
+    },
+    {
+     "d": "2026-12-12",
+     "s": "ENVC"
+    },
+    {
+     "d": "2026-12-14",
+     "s": "ENVC"
+    }
+   ],
+   "elec": {
+    "name": "Special elective",
+    "opts": [
+     {
+      "s": "SFII",
+      "dates": [
+       "2026-12-15",
+       "2026-12-16",
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-19"
+      ],
+      "secs": {
+       "FN": "SFII1",
+       "AN": "SFII2"
+      }
+     },
+     {
+      "s": "EIM",
+      "dates": [
+       "2026-12-15",
+       "2026-12-16",
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-19"
+      ]
+     },
+     {
+      "s": "EM",
+      "dates": [
+       "2026-12-15",
+       "2026-12-16",
+       "2026-12-17",
+       "2026-12-18"
+      ],
+      "extra": [
+       {
+        "d": "2027-01-20",
+        "p": "AN"
+       }
+      ]
+     },
+     {
+      "s": "I-5.0",
+      "dates": [
+       "2026-12-16",
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-19"
+      ],
+      "extra": [
+       {
+        "d": "2027-01-20",
+        "p": "AN"
+       }
+      ]
+     },
+     {
+      "s": "DT",
+      "dates": [
+       "2026-12-16",
+       "2026-12-17",
+       "2026-12-18",
+       "2026-12-19"
+      ],
+      "extra": [
+       {
+        "d": "2027-01-20",
+        "p": "AN"
+       }
+      ]
+     }
+    ]
+   },
+   "pick": [
+    "BT",
+    "FM",
+    "PAF",
+    "C&BM",
+    "PM",
+    "BM",
+    "MM",
+    "DM",
+    "LM",
+    "OMS",
+    "NLP"
+   ],
+   "week": {
+    "1": [
+     [
+      1,
+      2,
+      [
+       "MM2",
+       "BT"
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       "FM1",
+       "FM2"
+      ]
+     ],
+     [
+      5,
+      9,
+      [
+       "PROJECT"
+      ]
+     ]
+    ],
+    "2": [
+     [
+      1,
+      2,
+      [
+       "MM1",
+       "OMS"
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       "BM",
+       "PAF2",
+       "LM1"
+      ]
+     ],
+     [
+      5,
+      9,
+      [
+       "PROJECT"
+      ]
+     ]
+    ],
+    "3": [
+     [
+      1,
+      1,
+      [
+       "MM2",
+       "BT"
+      ]
+     ],
+     [
+      2,
+      2,
+      [
+       "PAF1",
+       "LM2",
+       "PM"
+      ]
+     ],
+     [
+      3,
+      3,
+      [
+       "C&BM",
+       "DM2"
+      ]
+     ],
+     [
+      4,
+      4,
+      [
+       "BM",
+       "PAF2",
+       "LM1"
+      ]
+     ],
+     [
+      5,
+      5,
+      [
+       "MM1",
+       "OMS"
+      ]
+     ],
+     [
+      6,
+      9,
+      [
+       "PROJECT"
+      ]
+     ]
+    ],
+    "4": [
+     [
+      1,
+      2,
+      [
+       "PAF1",
+       "LM2",
+       "PM"
+      ]
+     ],
+     [
+      3,
+      4,
+      [
+       "C&BM",
+       "DM2"
+      ]
+     ]
+    ],
+    "5": [
+     [
+      1,
+      1,
+      [
+       "FM1",
+       "FM2"
+      ]
+     ],
+     [
+      2,
+      4,
+      [
+       "NLP",
+       "DM1"
+      ]
+     ],
+     [
+      5,
+      9,
+      [
+       "PROJECT"
+      ]
+     ]
+    ]
+   }
+  },
+  "wmse1": {
+   "y": 1,
+   "p": "wmse",
+   "label": "I MBA WM&SE · Sem II",
+   "start": "2026-12-07",
+   "reg": "2026-12-17",
+   "full": 7,
+   "room": "305",
+   "batches": [],
+   "courses": {
+    "GAI": {
+     "c": "24GW28",
+     "n": "Generative AI for Managers",
+     "f": "Mr Sathish"
+    },
+    "FDM": {
+     "c": "24GW21",
+     "n": "Financial Decision Making",
+     "f": "Dr Sangama"
+    },
+    "HRM": {
+     "c": "24GW22",
+     "n": "Human Resource Management",
+     "f": "Dr Ram Kumar"
+    },
+    "EDM": {
+     "c": "24GW23",
+     "n": "Economics for Decision Making",
+     "f": "Dr Sreeanandan"
+    },
+    "RM": {
+     "c": "24GW24",
+     "n": "Research Methods",
+     "f": "Dr Ravi Shankar Jetti"
+    },
+    "MC": {
+     "c": "24GW25",
+     "n": "Managerial Communication",
+     "f": "Dr Chenna Upendra"
+    },
+    "SSA": {
+     "c": "24GW26",
+     "n": "Spreadsheet Applications",
+     "f": "Dr Aiswarya D Pillai"
+    },
+    "FE II": {
+     "c": "24GW27",
+     "n": "Field Experience II",
+     "f": "Dr Vijay Vardhan",
+     "short": "FE2"
+    },
+    "SPORTS": {
+     "n": "Sports",
+     "f": "Mr Zakeer Khan"
+    },
+    "CLUB": {
+     "n": "Club activities"
+    }
+   },
+   "mods": [
+    {
+     "d": "2026-12-07",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-08",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-09",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-10",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-14",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-15",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-16",
+     "s": "GAI"
+    },
+    {
+     "d": "2026-12-11",
+     "s": "GAI/AN",
+     "keep": true
+    }
+   ],
+   "week": {
+    "1": [
+     [
+      1,
+      2,
+      "FDM"
+     ],
+     [
+      3,
+      4,
+      "EDM"
+     ],
+     [
+      5,
+      6,
+      "RM"
+     ]
+    ],
+    "2": [
+     [
+      1,
+      2,
+      "EDM"
+     ],
+     [
+      3,
+      4,
+      "HRM"
+     ],
+     [
+      5,
+      5,
+      "SPORTS"
+     ]
+    ],
+    "3": [
+     [
+      1,
+      2,
+      "RM"
+     ],
+     [
+      3,
+      4,
+      "FDM"
+     ],
+     [
+      5,
+      7,
+      "FE II"
+     ]
+    ],
+    "4": [
+     [
+      1,
+      2,
+      "MC"
+     ],
+     [
+      3,
+      4,
+      "SSA"
+     ],
+     [
+      5,
+      5,
+      "MC"
+     ],
+     [
+      6,
+      7,
+      "CLUB"
+     ]
+    ],
+    "5": [
+     [
+      1,
+      2,
+      "HRM"
+     ],
+     [
+      3,
+      4,
+      "MC"
+     ],
+     [
+      5,
+      6,
+      "SSA"
+     ]
+    ]
+   }
+  },
+  "wmse2": {
+   "y": 2,
+   "p": "wmse",
+   "label": "II MBA WM&SE · Sem IV",
+   "start": "2026-12-07",
+   "reg": "2026-12-07",
+   "full": 7,
+   "room": "312",
+   "batches": [],
+   "courses": {
+    "BSS": {
+     "c": "24GW41",
+     "n": "Business Strategies for Sustainability",
+     "f": "Dr D Kavitha"
+    },
+    "NVCE": {
+     "c": "24GW42",
+     "n": "New Venture Creation and Social Entrepreneurship",
+     "f": "Dr R Venkatalakshmi"
+    },
+    "DT": {
+     "c": "24GW43",
+     "n": "Design Thinking",
+     "f": "Dr Vijaya Vardhan Manchala"
+    },
+    "BP": {
+     "c": "24GW44",
+     "n": "Business Plan",
+     "f": "Dr S Aruna Prabha"
+    },
+    "PROJECT": {
+     "n": "Project"
+    }
+   },
+   "mods": [],
+   "week": {
+    "1": [
+     [
+      1,
+      2,
+      "DT"
+     ],
+     [
+      3,
+      7,
+      "PROJECT"
+     ]
+    ],
+    "2": [
+     [
+      1,
+      2,
+      "BP"
+     ],
+     [
+      3,
+      4,
+      "BSS"
+     ],
+     [
+      5,
+      7,
+      "PROJECT"
+     ]
+    ],
+    "3": [
+     [
+      1,
+      2,
+      "BSS"
+     ],
+     [
+      3,
+      7,
+      "PROJECT"
+     ]
+    ],
+    "4": [
+     [
+      1,
+      2,
+      "NVCE"
+     ],
+     [
+      3,
+      4,
+      "DT"
+     ]
+    ],
+    "5": [
+     [
+      1,
+      2,
+      "BP"
+     ],
+     [
+      3,
+      4,
+      "NVCE"
+     ],
+     [
+      5,
+      7,
+      "PROJECT"
+     ]
+    ]
+   }
+  }
+ }
 }
