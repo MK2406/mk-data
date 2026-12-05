@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120502,
+ "version": 2026120503,
  "updated": "2026-12-05",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -950,6 +950,151 @@
     ]
    },
    "id": "c20261207mxacft9qi3x"
+  },
+  {
+   "date": "2027-01-08",
+   "t": "Class Committee Meeting I (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270108mxad499figp"
+  },
+  {
+   "date": "2027-01-18",
+   "end": "2027-01-20",
+   "t": "Mid-term examinations (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270118mxad499fatm"
+  },
+  {
+   "date": "2027-02-19",
+   "t": "Class Committee Meeting II (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270219mxad499f9qv"
+  },
+  {
+   "date": "2027-03-30",
+   "t": "Last day to submit internship companies to the Program office",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270330mxad499fvc1"
+  },
+  {
+   "date": "2027-04-01",
+   "t": "Class Committee Meeting III (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270401mxad499f7qo"
+  },
+  {
+   "date": "2027-04-08",
+   "t": "Business Immersion viva (I MBA)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba"
+    ]
+   },
+   "id": "c20270408mxad499f04s"
+  },
+  {
+   "date": "2027-04-16",
+   "t": "Last working day (Semester II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270416mxad499fnl3"
+  },
+  {
+   "date": "2027-04-20",
+   "t": "Semester II exams begin",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270420mxad499fs5z"
+  },
+  {
+   "date": "2027-05-03",
+   "t": "I MBA internship begins",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba"
+    ]
+   },
+   "id": "c20270503mxad499fssu"
+  },
+  {
+   "date": "2026-12-07",
+   "t": "Semester II classes begin",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ]
+   },
+   "id": "c20261207mxad4tl1wrx"
   }
  ],
  "mess": {
