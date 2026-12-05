@@ -117,7 +117,38 @@ footer b{color:var(--ink2)}
 }
 @media print{.hero{background:#5546F6;-webkit-print-color-adjust:exact;print-color-adjust:exact}.toc{display:none}.cols{grid-template-columns:minmax(0,1fr)}.card,.sec,.glance{box-shadow:none;break-inside:avoid}}
 .thm{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--s1);color:var(--ink);font:700 13px/1 inherit;cursor:pointer}.thm svg{width:16px;height:16px}
-main *{min-width:0}.card,.sec{overflow-wrap:anywhere}code,pre,.path{white-space:normal!important;overflow-wrap:anywhere}html,body{overflow-x:hidden}
+main *{min-width:0}.card,.sec{overflow-wrap:anywhere}code,pre,.path{white-space:normal!important;overflow-wrap:anywhere}html,body{overflow-x:clip}
+
+/* ---------- 1.0.23 refresh: top bar, phone jump bar, compact summary ---------- */
+.top{position:sticky;top:0;z-index:30;backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);background:color-mix(in srgb,var(--bg) 80%,transparent);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:10px;height:58px;padding:0 18px}
+.top .lg2{width:32px;height:32px;border-radius:10px;background:#0C0C0E;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);display:grid;place-items:center;flex:none}
+.top b{font-size:14.5px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--ink);text-decoration:none}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:6px}
+.top nav a{font-size:13.5px;font-weight:700;text-decoration:none;color:var(--ink2);padding:8px 12px;border-radius:999px;white-space:nowrap}
+.top nav a:hover{background:var(--s2);color:var(--ink)}
+.top nav a.get{background:var(--ink);color:var(--bg)}
+.top .thm{position:static}
+.jump{display:none}
+@media (max-width:900px){
+ .top nav a.hm{display:none}
+ .jump{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;position:sticky;top:58px;z-index:25;margin:0 -20px 14px;padding:10px 20px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+ .jump::-webkit-scrollbar{display:none}
+ .jump a{flex:none;font-size:13px;font-weight:700;text-decoration:none;color:var(--ink2);background:var(--s1);border:1px solid var(--line);border-radius:999px;padding:7px 12px}
+ .jump a.on{background:var(--acc);border-color:var(--acc);color:#fff}
+ html{scroll-padding-top:120px}
+}
+@media (max-width:640px){
+ .tbl tr{display:grid;grid-template-columns:1fr auto;gap:4px 12px;align-items:start;padding:12px 0}
+ .tbl td:first-child{grid-column:1;font-size:14.5px;line-height:1.35}
+ .tbl td[data-l="Does MK collect it?"]{grid-column:2;grid-row:1;padding-top:0}
+ .tbl td[data-l="Where it lives"]{grid-column:1/-1;font-size:13.5px;line-height:1.45;color:var(--ink3)}
+ .tbl td[data-l]::before{display:none}
+ .top b{display:none}
+}
+.fx{opacity:0;transform:translateY(14px);transition:opacity .6s cubic-bezier(.2,.8,.2,1),transform .6s cubic-bezier(.2,.8,.2,1)}.fx.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
+@media print{.top,.jump{display:none}}
 </style>
 <script>/* light / dark: follows the phone unless you choose; remembered on this device */
 (function(){var d=document.documentElement,K="mk-theme";function cur(){try{return localStorage.getItem(K)||""}catch(e){return ""}}
@@ -150,7 +181,8 @@ apply(cur());document.addEventListener("DOMContentLoaded",function(){apply(cur()
  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
 </svg>
 
-<header class="hero"><div class="wrap"><div style="display:flex;justify-content:flex-end;margin-bottom:8px"><button class="thm" type="button" onclick="mkTheme()"></button></div>
+<div class="top"><div class="wrap"><a href="index.html" class="lg2" aria-label="MK home"><svg width="20" height="10" viewBox="0 0 128 64" aria-hidden="true"><path fill="#fff" d="M0,64L0,0L12,0L12,64Z M12,0L30,26L48,0L48,22L30,48L12,22Z M48,0L60,0L60,64L48,64Z M70,0L82,0L82,64L70,64Z M82,24L106,0L123,0L82,41Z M85,38L96,27L128,64L111,64Z"/></svg></a><a href="index.html" style="text-decoration:none;min-width:0"><b>MK – Campus Companion</b></a><nav><a class="hm" href="index.html">Home</a><button class="thm" type="button" onclick="mkTheme()"></button><a class="get" href="https://play.google.com/store/apps/details?id=com.mohankumar.mk" rel="noopener">Get the app</a></nav></div></div>
+<header class="hero"><div class="wrap">
   <div class="brand"><div class="lg"><svg width="28" height="14" viewBox="0 0 128 64" aria-hidden="true"><path fill="#fff" d="M0,64L0,0L12,0L12,64Z M12,0L30,26L48,0L48,22L30,48L12,22Z M48,0L60,0L60,64L48,64Z M70,0L82,0L82,64L70,64Z M82,24L106,0L123,0L82,41Z M85,38L96,27L128,64L111,64Z"/></svg></div>
     <div><b>MK – Campus Companion</b><span>Privacy policy</span></div></div>
   <h1>Your data stays on your phone. <span class="pz" role="img" aria-label="peace">✌️</span></h1>
@@ -170,6 +202,7 @@ apply(cur());document.addEventListener("DOMContentLoaded",function(){apply(cur()
     <div class="g"><i><svg class="i"><use href="#check"/></svg></i><div><b>Nothing sold or shared</b><span>Not to anyone, ever</span></div></div>
   </div>
 
+  <nav class="jump" aria-label="Jump to"><a href="#flow">How data moves</a><a href="#summary">Data summary</a><a href="#s1">What MK does not collect</a><a href="#s2">eCampus login</a><a href="#s3">Data on your phone</a><a href="#s4">Data MK downloads</a><a href="#s5">Reminders</a><a href="#s6">Links and updates</a><a href="#s7">Feedback</a><a href="#delete">Deleting your data</a><a href="#s9">Contact</a></nav>
   <div class="cols">
     <nav class="toc" aria-label="On this page"><p>On this page</p>
       <a href="#flow"><span>✦</span>How data moves</a>
@@ -289,5 +322,13 @@ apply(cur());document.addEventListener("DOMContentLoaded",function(){apply(cur()
   </div>
 </div></main>
 <footer><b>MK – Campus Companion</b> · Unofficial. Not made by PSG.</footer>
+<script>
+/* top bar, jump bar highlight and gentle fade-in; nothing is tracked */
+(function(){var J=document.querySelectorAll('.jump a'),S=[].map.call(J,function(a){return document.querySelector(a.getAttribute('href'))});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('main section').forEach(function(c,i){if(i>0){c.classList.add('fx');io.observe(c)}});
+var ao=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var k=S.indexOf(e.target);J.forEach(function(a,i){a.classList.toggle('on',i===k)});var a=J[k];if(a&&a.parentNode.scrollTo)a.parentNode.scrollTo({left:a.offsetLeft-20,behavior:'smooth'})})},{rootMargin:'-130px 0px -70% 0px'});
+S.forEach(function(x){x&&ao.observe(x)})}})();
+</script>
 </body>
 </html>
