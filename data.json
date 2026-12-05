@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120501,
+ "version": 2026120502,
  "updated": "2026-12-05",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -637,7 +637,16 @@
    "id": "c202701211",
    "date": "2027-01-21",
    "t": "Class Committee Meeting I (Sem IV)",
-   "cat": "key"
+   "cat": "key",
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   }
   },
   {
    "id": "c202701221",
@@ -669,13 +678,31 @@
    "id": "c202702251",
    "date": "2027-02-25",
    "t": "Class Committee Meeting II (Sem IV)",
-   "cat": "key"
+   "cat": "key",
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   }
   },
   {
    "id": "c202702271",
    "date": "2027-02-27",
    "t": "Project completion (MBA) · Research paper submission (WM&SE)",
-   "cat": "key"
+   "cat": "key",
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   }
   },
   {
    "id": "c202703031",
@@ -706,7 +733,16 @@
    "id": "c202703251",
    "date": "2027-03-25",
    "t": "Last working day (Semester IV)",
-   "cat": "key"
+   "cat": "key",
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   }
   },
   {
    "id": "c202703261",
@@ -718,7 +754,16 @@
    "id": "c202703291",
    "date": "2027-03-29",
    "t": "Semester IV exams begin",
-   "cat": "key"
+   "cat": "key",
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   }
   },
   {
    "id": "c202704071",
@@ -760,6 +805,151 @@
     ]
    },
    "id": "c20261207mxa85tfjk83"
+  },
+  {
+   "date": "2027-01-08",
+   "t": "Class Committee Meeting I (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270108mxacf8v7zkd"
+  },
+  {
+   "date": "2027-01-18",
+   "end": "2027-01-20",
+   "t": "Mid-term examinations (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270118mxacf8v82qn"
+  },
+  {
+   "date": "2027-02-19",
+   "t": "Class Committee Meeting II (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270219mxacf8v8eki"
+  },
+  {
+   "date": "2027-03-30",
+   "t": "Last day to submit internship companies to the Program office",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270330mxacf8v8agq"
+  },
+  {
+   "date": "2027-04-01",
+   "t": "Class Committee Meeting III (Sem II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270401mxacf8v81xu"
+  },
+  {
+   "date": "2027-04-08",
+   "t": "Business Immersion viva (I MBA)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba"
+    ]
+   },
+   "id": "c20270408mxacf8v8d8t"
+  },
+  {
+   "date": "2027-04-16",
+   "t": "Last working day (Semester II)",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270416mxacf8v81no"
+  },
+  {
+   "date": "2027-04-20",
+   "t": "Semester II exams begin",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270420mxacf8v8y68"
+  },
+  {
+   "date": "2027-05-03",
+   "t": "I MBA internship begins",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ],
+    "p": [
+     "mba"
+    ]
+   },
+   "id": "c20270503mxacf8v8noe"
+  },
+  {
+   "date": "2026-12-07",
+   "t": "Semester II classes begin",
+   "cat": "key",
+   "for": {
+    "y": [
+     1
+    ]
+   },
+   "id": "c20261207mxacft9qi3x"
   }
  ],
  "mess": {
