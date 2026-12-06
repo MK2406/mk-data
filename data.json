@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120602,
+ "version": 2026120603,
  "updated": "2026-12-06",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -3973,15 +3973,15 @@
  "annLater": [
   {
    "id": "amxbbo4sz",
-   "t": "Pick your \"Batch\" for tomorrow 🗓️",
-   "b": "Open MK and Pick your Batch and Elective.\nMissed it? Tap Schedule Tab -> Batch Button.\n\nLike MK? \"Share it\" Anything to improve \"Tell us\" 👇",
+   "t": "Pick your batch for tomorrow 🗓️",
+   "b": "Open MK and pick your batch and elective (or tap Batch on Schedule).\nLike it? Share MK. Problem or idea? Tell us 👇",
    "to": "MBA I & II",
    "date": "2026-12-06",
-   "bm": "Open MK and **Pick your Batch and Elective**.\nMissed it? Tap *Schedule Tab -> Batch Button*.\n\nLike MK? *\"Share it\"* Anything to improve *\"Tell us\"* 👇",
+   "bm": "Open MK and **pick your batch and elective** (or tap Batch on Schedule).\nLike it? Share MK. Problem or idea? Tell us 👇",
    "link": "https://play.google.com/store/apps/details?id=com.mohankumar.mk",
    "btn": "Share MK",
    "link2": "https://docs.google.com/forms/d/e/1FAIpQLScLyQPoPoFBayZ4Qh9zynDW1p6-XZT18ex3HF2xHX9-c-pYaQ/viewform",
-   "btn2": "Report a problem",
+   "btn2": "Tell us",
    "tag": "imp",
    "until": "2026-12-20",
    "pin": true,
