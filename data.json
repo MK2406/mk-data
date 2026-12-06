@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120605,
+ "version": 2026120606,
  "updated": "2026-12-06",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -216,12 +216,277 @@
    "short": "BA"
   },
   "24VB01": {
-   "name": "Emotional Intelligence for…",
-   "short": "EI"
+   "name": "Emotional Intelligence for Managers",
+   "short": "EI",
+   "t": "2026-12-07",
+   "staff": "Dr R Deepa",
+   "room": "412"
   },
   "24GB08": {
    "name": "Performance Management",
-   "short": "PFM"
+   "short": "PFM",
+   "t": "2026-12-07",
+   "staff": "Dr R Indumathy",
+   "room": "001"
+  },
+  "24GM20": {
+   "name": "Financial Management",
+   "short": "FM",
+   "t": "2026-12-07",
+   "staff": "A: Dr Shreenivasan · B: Dr Nithya · C: Dr Shreenivasan · D: Dr J Nancy Christina",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM21": {
+   "name": "Human Resource Management",
+   "short": "HRM",
+   "t": "2026-12-07",
+   "staff": "A: Dr Ram Kumar · B: Dr M Kirupa Pryadarshini · C: Dr Firdaus Bashir · D: Dr R Indumathy",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM22": {
+   "name": "Marketing Management",
+   "short": "MM",
+   "t": "2026-12-07",
+   "staff": "A: Dr Shirly · B: Dr T Priyanga · C: Dr Venkatalakshmi R · D: Dr Shirly",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM23": {
+   "name": "Operations Management",
+   "short": "OM",
+   "t": "2026-12-07",
+   "staff": "A: Dr V Harish · B: Mr V Imayavendan · C: Dr A Sandhya · D: Mr V Imayavendan",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM24": {
+   "name": "Business Analytics",
+   "short": "BA",
+   "t": "2026-12-07",
+   "staff": "A: Dr R Sujatha · B: Dr B Uma Maheswari · C: Dr Rathimala Kannan · D: Ms Kalaiarasi",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM25": {
+   "name": "Research Methods",
+   "short": "RM",
+   "t": "2026-12-07",
+   "staff": "A: Dr J Sekkizhar · B: Dr J Nancy Christina · C: Dr Sangama · D: Ms C Dhanya",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM27": {
+   "name": "Business Immersion Project",
+   "short": "BIP",
+   "t": "2026-12-07",
+   "staff": "A: Dr Sangama · B: Dr Udaykumar · C: Ms Dhanya · D: Dr Kanagathara",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM28": {
+   "name": "Global Immersion Project",
+   "short": "GIP",
+   "t": "2026-12-07",
+   "staff": "A: Dr D Susana · B: Dr V Srividya · C: Dr D Susana · D: Dr V Srividya",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM26": {
+   "name": "Data Visualization",
+   "short": "DV",
+   "t": "2026-12-07",
+   "staff": "A: Dr M Ganeshwari · B: Dr M Ganeshwari · C: Mr Sathish · D: Dr A Sandhya",
+   "room": "A: 101 · B: 109 · C: 401 · D: 405"
+  },
+  "24GM29": {
+   "name": "Generative AI for Managers",
+   "short": "GAI",
+   "t": "2026-12-07",
+   "staff": "A: Dr Rathimala Kannan · B: Dr Chenna Upendra Madduri · C: Dr Chenna Upendra Madduri · D: Ms Kalaiarasi",
+   "room": "A: Computer Lab · B: 109 · C: 401 · D: 405"
+  },
+  "24GM41": {
+   "name": "Entrepreneurship & New Venture Creation",
+   "short": "ENVC",
+   "t": "2026-12-07",
+   "staff": "A: Dr M Vijaya Vardhan · B: Dr A Sandhya · C: Dr S Aruna Prabha · D: Dr Shreenivasan",
+   "room": "A: 001 · B: 007 · C: 411 · D: 511"
+  },
+  "24VA02": {
+   "name": "Sustainable Finance & Impact Investing",
+   "short": "SFII",
+   "t": "2026-12-07",
+   "staff": "Dr Sreeanandan / Dr S Arunaprabha",
+   "room": "511"
+  },
+  "24VC02": {
+   "name": "Event Management",
+   "short": "EM",
+   "t": "2026-12-07",
+   "staff": "Dr T Priyanga",
+   "room": "411"
+  },
+  "24VD04": {
+   "name": "Industry 5.0",
+   "short": "I-5.0",
+   "t": "2026-12-07",
+   "staff": "Dr Ganesh Kumar",
+   "room": "007"
+  },
+  "24VE04": {
+   "name": "Digital Twin",
+   "short": "DT",
+   "t": "2026-12-07",
+   "staff": "Dr R Venkatalakshmi",
+   "room": "001"
+  },
+  "24GA10": {
+   "name": "Business Taxation",
+   "short": "BT",
+   "t": "2026-12-07",
+   "staff": "Dr M Ganeshwari",
+   "room": "007"
+  },
+  "24GA06": {
+   "name": "Financial Modelling",
+   "short": "FM",
+   "t": "2026-12-07",
+   "staff": "Dr J Ravi Shankar / Mr G Kangasabapathy",
+   "room": "Trading Lab / 001"
+  },
+  "24GA07": {
+   "name": "Project Appraisal and Finance",
+   "short": "PAF",
+   "t": "2026-12-07",
+   "staff": "Dr Nithya",
+   "room": "Trading Lab"
+  },
+  "24GB01": {
+   "name": "Compensation & Benefits Management",
+   "short": "C&BM",
+   "t": "2026-12-07",
+   "staff": "Dr R Deepa",
+   "room": "007"
+  },
+  "24GC01": {
+   "name": "Brand Management",
+   "short": "BM",
+   "t": "2026-12-07",
+   "staff": "Dr K Arul Rajan",
+   "room": "007"
+  },
+  "24GC11": {
+   "name": "Marketing Metrics",
+   "short": "MM",
+   "t": "2026-12-07",
+   "staff": "Dr R Chitra",
+   "room": "001"
+  },
+  "24GC04": {
+   "name": "Digital Marketing",
+   "short": "DM",
+   "t": "2026-12-07",
+   "staff": "Dr S Narendra Rathnaraj",
+   "room": "411"
+  },
+  "24GD07": {
+   "name": "Lean Management",
+   "short": "LM",
+   "t": "2026-12-07",
+   "staff": "Dr V Harish",
+   "room": "411"
+  },
+  "24GD08": {
+   "name": "Operations Modeling & Simulation",
+   "short": "OMS",
+   "t": "2026-12-07",
+   "staff": "Dr J Sekkizhar",
+   "room": "007"
+  },
+  "24GE08": {
+   "name": "Natural Language Processing",
+   "short": "NLP",
+   "t": "2026-12-07",
+   "staff": "Dr Rathimala Kannan",
+   "room": "Computer Lab"
+  },
+  "24GW28": {
+   "name": "Generative AI for Managers",
+   "short": "GAI",
+   "t": "2026-12-07",
+   "staff": "Mr Sathish",
+   "room": "305"
+  },
+  "24GW21": {
+   "name": "Financial Decision Making",
+   "short": "FDM",
+   "t": "2026-12-07",
+   "staff": "Dr Sangama",
+   "room": "305"
+  },
+  "24GW22": {
+   "name": "Human Resource Management",
+   "short": "HRM",
+   "t": "2026-12-07",
+   "staff": "Dr Ram Kumar",
+   "room": "305"
+  },
+  "24GW23": {
+   "name": "Economics for Decision Making",
+   "short": "EDM",
+   "t": "2026-12-07",
+   "staff": "Dr Sreeanandan",
+   "room": "305"
+  },
+  "24GW24": {
+   "name": "Research Methods",
+   "short": "RM",
+   "t": "2026-12-07",
+   "staff": "Dr Ravi Shankar Jetti",
+   "room": "305"
+  },
+  "24GW25": {
+   "name": "Managerial Communication",
+   "short": "MC",
+   "t": "2026-12-07",
+   "staff": "Dr Chenna Upendra",
+   "room": "305"
+  },
+  "24GW26": {
+   "name": "Spreadsheet Applications",
+   "short": "SSA",
+   "t": "2026-12-07",
+   "staff": "Dr Aiswarya D Pillai",
+   "room": "305"
+  },
+  "24GW27": {
+   "name": "Field Experience II",
+   "short": "FEII",
+   "t": "2026-12-07",
+   "staff": "Dr Vijay Vardhan",
+   "room": "305"
+  },
+  "24GW41": {
+   "name": "Business Strategies for Sustainability",
+   "short": "BSS",
+   "t": "2026-12-07",
+   "staff": "Dr D Kavitha",
+   "room": "312"
+  },
+  "24GW42": {
+   "name": "New Venture Creation and Social Entrepreneurship",
+   "short": "NVCE",
+   "t": "2026-12-07",
+   "staff": "Dr R Venkatalakshmi",
+   "room": "312"
+  },
+  "24GW43": {
+   "name": "Design Thinking",
+   "short": "DT",
+   "t": "2026-12-07",
+   "staff": "Dr Vijaya Vardhan Manchala",
+   "room": "312"
+  },
+  "24GW44": {
+   "name": "Business Plan",
+   "short": "BP",
+   "t": "2026-12-07",
+   "staff": "Dr S Aruna Prabha",
+   "room": "312"
   }
  },
  "exams": [
