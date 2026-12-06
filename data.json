@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120601,
+ "version": 2026120602,
  "updated": "2026-12-06",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -3973,7 +3973,7 @@
  "annLater": [
   {
    "id": "amxbbo4sz",
-   "t": "Pick your batch for tomorrow 🗓️",
+   "t": "Pick your \"Batch\" for tomorrow 🗓️",
    "b": "Open MK and Pick your Batch and Elective.\nMissed it? Tap Schedule Tab -> Batch Button.\n\nLike MK? \"Share it\" Anything to improve \"Tell us\" 👇",
    "to": "MBA I & II",
    "date": "2026-12-06",
