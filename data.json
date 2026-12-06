@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120506,
- "updated": "2026-12-05",
+ "version": 2026120601,
+ "updated": "2026-12-06",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -2062,42 +2062,7 @@
    "from": "2025-11-01"
   }
  },
- "announcements": [
-  {
-   "id": "amwx9f3qr",
-   "t": "Semester feedback: Fill by 2 Dec, 5 pm",
-   "b": "Semester End Feedback is open on eCampus from 26 Nov, 11 am to 2 Dec, 5 pm. For MBA and MBA (WM&SE) semesters 1 & 3, and Integrated MBA semester 1. Tap below; it opens already logged in.",
-   "to": "MBA, MBA (WM&SE), Integrated MBA",
-   "date": "2026-11-26",
-   "edited": true,
-   "link": "https://ecampus.psgtech.ac.in/studzone/Feedback/endsemester",
-   "btn": "Fill",
-   "until": "2026-12-02",
-   "pin": true,
-   "for": {
-    "y": [
-     1,
-     2
-    ],
-    "p": [
-     "mba",
-     "wmse",
-     "imba"
-    ]
-   }
-  },
-  {
-   "id": "amx67l90j",
-   "t": "MK is on Google Play for everyone 🎉",
-   "b": "Exam tomorrow? MK shows your hall, row and seat on the home screen and stays silent during your exam.\nAttendance with the maths done, timetable with class reminders, CA marks, mess menu and token booking. Free, no ads, your data stays on your phone. Made by a student · Unofficial.\nPass it on to your class 🙌",
-   "to": "Everyone",
-   "date": "2026-12-02",
-   "link": "https://play.google.com/store/apps/details?id=com.mohankumar.mk",
-   "btn": "Open",
-   "until": "2026-12-20",
-   "pin": true
-  }
- ],
+ "announcements": [],
  "links": {
   "feedback": "https://docs.google.com/forms/d/e/1FAIpQLScLyQPoPoFBayZ4Qh9zynDW1p6-XZT18ex3HF2xHX9-c-pYaQ/viewform?usp=pp_url&entry.84489064=%7Btext%7D",
   "collegeCal": "https://docs.google.com/spreadsheets/d/1BZrz-BJg9XoRVbdrPwcV7SXkiieoRLYHaUKXwGHqfsI/edit",
@@ -2112,7 +2077,9 @@
  ],
  "appUpdate": {
   "latest": 23,
-  "name": "1.0.23"
+  "name": "1.0.23",
+  "notes": "New semester timetable and class reminders",
+  "urgent": 1
  },
  "live": true,
  "catalog": [
@@ -4002,5 +3969,28 @@
     ]
    }
   }
- }
+ },
+ "annLater": [
+  {
+   "id": "amxbbo4sz",
+   "t": "Pick your batch for tomorrow 🗓️",
+   "b": "Open MK and Pick your Batch and Elective.\nMissed it? Tap Schedule Tab -> Batch Button.\n\nLike MK? \"Share it\" Anything to improve \"Tell us\" 👇",
+   "to": "MBA I & II",
+   "date": "2026-12-06",
+   "bm": "Open MK and **Pick your Batch and Elective**.\nMissed it? Tap *Schedule Tab -> Batch Button*.\n\nLike MK? *\"Share it\"* Anything to improve *\"Tell us\"* 👇",
+   "link": "https://play.google.com/store/apps/details?id=com.mohankumar.mk",
+   "btn": "Share MK",
+   "link2": "https://docs.google.com/forms/d/e/1FAIpQLScLyQPoPoFBayZ4Qh9zynDW1p6-XZT18ex3HF2xHX9-c-pYaQ/viewform",
+   "btn2": "Report a problem",
+   "tag": "imp",
+   "until": "2026-12-20",
+   "pin": true,
+   "for": {
+    "p": [
+     "mba"
+    ]
+   },
+   "from": "2026-12-06T17:05"
+  }
+ ]
 }
