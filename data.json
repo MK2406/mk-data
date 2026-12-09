@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026120611,
- "updated": "2026-12-06",
+ "version": 2026121001,
+ "updated": "2026-12-10",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -2358,10 +2358,8 @@
   "CoE Semester Examinations Nov 2026 timetable (09.10.2026) + correction (22.10.2026)"
  ],
  "appUpdate": {
-  "latest": 26,
-  "name": "1.0.26",
-  "notes": "Timetable is live.",
-  "urgent": 1
+  "latest": 27,
+  "name": "1.0.27"
  },
  "live": true,
  "catalog": [
