@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026121001,
+ "version": 2026121002,
  "updated": "2026-12-10",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -2359,7 +2359,9 @@
  ],
  "appUpdate": {
   "latest": 27,
-  "name": "1.0.27"
+  "name": "1.0.27",
+  "notes": "Moodle Integration and Girls Hostel Leave Portal Changed",
+  "urgent": 1
  },
  "live": true,
  "catalog": [
