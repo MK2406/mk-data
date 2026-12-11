@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026121201,
+ "version": 2026121202,
  "updated": "2026-12-12",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -2340,7 +2340,6 @@
    "link2": "https://docs.google.com/forms/d/e/1FAIpQLScLyQPoPoFBayZ4Qh9zynDW1p6-XZT18ex3HF2xHX9-c-pYaQ/viewform",
    "btn2": "Tell us",
    "tag": "imp",
-   "until": "2026-12-20",
    "pin": true,
    "edited": true
   }
