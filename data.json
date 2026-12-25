@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026122501,
- "updated": "2026-12-25",
+ "version": 2026122601,
+ "updated": "2026-12-26",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -2403,10 +2403,8 @@
   "CoE Semester Examinations Nov 2026 timetable (09.10.2026) + correction (22.10.2026)"
  ],
  "appUpdate": {
-  "latest": 27,
-  "name": "1.0.27",
-  "notes": "Moodle Integration and Girls Hostel Leave Portal Changed",
-  "urgent": 1
+  "latest": 28,
+  "name": "1.0.28"
  },
  "live": true,
  "catalog": [
