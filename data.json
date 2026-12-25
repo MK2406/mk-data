@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026121903,
- "updated": "2026-12-19",
+ "version": 2026122501,
+ "updated": "2026-12-25",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -957,7 +957,7 @@
   {
    "id": "c202702271",
    "date": "2027-02-27",
-   "t": "Project completion (MBA) · Research paper submission (WM&SE)",
+   "t": "Project completion (MBA) · Published research paper submission (WM&SE)",
    "cat": "key",
    "for": {
     "y": [
@@ -1204,6 +1204,53 @@
     ]
    },
    "id": "c20270503mxahxd916vw"
+  },
+  {
+   "date": "2027-01-11",
+   "end": "2027-01-13",
+   "t": "Interim Review: Research paper submission",
+   "cat": "key",
+   "rem": 1,
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270111my325tpsjgi"
+  },
+  {
+   "date": "2027-02-04",
+   "end": "2027-02-05",
+   "t": "Phase 2 Final Viva: Research paper submission and viva",
+   "cat": "key",
+   "rem": 1,
+   "for": {
+    "y": [
+     2
+    ],
+    "p": [
+     "mba",
+     "wmse"
+    ]
+   },
+   "id": "c20270204my325tpsm3k"
+  },
+  {
+   "date": "2027-01-25",
+   "t": "Placement Training",
+   "cat": "key",
+   "id": "c20270125my325tpsapd"
+  },
+  {
+   "date": "2027-01-27",
+   "end": "2027-01-30",
+   "t": "Placement Training",
+   "cat": "key",
+   "id": "c20270127my325tpsre1"
   }
  ],
  "mess": {
@@ -1502,7 +1549,6 @@
      "Semiya upma",
      "*Omelette",
      "Butter",
-     "Jam",
      "Pudina thuvaiyal"
     ],
     "lunch": [
@@ -3670,7 +3716,7 @@
      "c": "24GD07",
      "n": "Lean Management",
      "f": "Dr V Harish",
-     "r": "411",
+     "r": "001 / 411",
      "sec": 2
     },
     "OMS": {
