@@ -1,0 +1,3 @@
+(function(){var A=[].slice.call(document.querySelectorAll("#toc a")),S=A.map(function(a){return document.querySelector(a.getAttribute("href"))}),n=document.getElementById("toc");if(!("IntersectionObserver" in window))return;
+function on(){var k=0;S.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.35)k=i});A.forEach(function(a,i){var x=i===k;if(x&&!a.classList.contains("on")&&n.scrollWidth>n.clientWidth)n.scrollTo({left:a.offsetLeft-20,behavior:"smooth"});a.classList.toggle("on",x)})}
+var t;addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(function(){t=0;on()})},{passive:true});on()})();
