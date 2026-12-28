@@ -1,8 +1,8 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026122601,
- "updated": "2026-12-26",
+ "version": 2026122901,
+ "updated": "2026-12-29",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
   [
@@ -2049,7 +2049,7 @@
      "Tea",
      "Coffee",
      "Milk",
-     "Bread toast",
+     "Bread",
      "Butter",
      "Jam"
     ],
@@ -2060,67 +2060,70 @@
    "menu": {
     "Monday": {
      "breakfast": [
-      "Cabbage paratha",
-      "Choley",
+      "Mooli paratha",
+      "Chole",
       "Suji halwa",
       "Curd",
       "Daliya",
       "*Boiled egg"
      ],
      "lunch": [
-      "Patta gobi aloo",
+      "Roti",
+      "Patta gobi matar",
       "Dal",
       "Rice",
       "Salad",
       "Papad",
       "*Omelette",
-      "Roti",
-      "Salad raitha",
+      "Raita",
       "Lemon juice"
      ],
      "snacks": [
-      "Chat papdi",
+      "Chaat papdi",
+      "Bread",
       "Ginger tea",
       "Coffee",
       "Milk"
      ],
      "dinner": [
-      "Romali roti",
-      "Mixed veg salna",
-      "Salad raitha",
+      "Butter roti",
+      "Butter paneer",
+      "Salad",
+      "Raita",
       "Kheer",
       "*Egg curry",
-      "Plain rice",
+      "Rice",
       "Dal"
      ]
     },
     "Tuesday": {
      "breakfast": [
-      "Plain paratha",
+      "Aloo paratha",
       "Daliya",
       "Poha",
       "*Boiled egg"
      ],
      "lunch": [
+      "Puri",
       "Kashmiri channa",
       "Dal tadka",
-      "Puri",
       "Rice",
       "Salad",
-      "Sweet",
       "Papad",
+      "Sweet",
       "*Boiled egg",
-      "Butter milk"
+      "Buttermilk"
      ],
      "snacks": [
-      "Sweet corn",
+      "Kachori (1)",
+      "Bread",
       "Tea",
       "Coffee",
       "Milk"
      ],
      "dinner": [
-      "Tandoori roti",
-      "Mattar paneer",
+      "Roti",
+      "Matar paneer",
       "*Chilli gobi",
       "Rice",
       "Dal tadka"
@@ -2128,22 +2131,23 @@
     },
     "Wednesday": {
      "breakfast": [
-      "Aata / channa halwa",
+      "Paneer paratha",
+      "Aata / chana halwa",
       "Poha",
-      "Onion paratha",
       "*Boiled egg"
      ],
      "lunch": [
       "Aloo gobi",
       "Plain paratha",
-      "Channa dal",
+      "Chana dal",
       "Salad",
       "*Omelette",
-      "Salad raitha",
+      "Raita",
       "Rice"
      ],
      "snacks": [
-      "Cutlet (1)",
+      "French fries",
+      "Bread",
       "Tea",
       "Milk",
       "Sukku coffee"
@@ -2151,7 +2155,7 @@
      "dinner": [
       "Naan",
       "Palak paneer",
-      "Raitha",
+      "Raita",
       "*Butter chicken",
       "Rice",
       "Dal tadka"
@@ -2159,16 +2163,17 @@
     },
     "Thursday": {
      "breakfast": [
-      "Onion paratha",
-      "Curd",
+      "Roti",
+      "Veg masala",
       "Daliya",
+      "Curd",
       "*Boiled egg"
      ],
      "lunch": [
       "Roti",
       "Rice",
-      "Dhal makhni",
-      "Bottleguard sabzi",
+      "Dal makhni",
+      "Matar mushroom",
       "Salad",
       "*Half fry egg",
       "Salt lassi",
@@ -2177,12 +2182,13 @@
      ],
      "snacks": [
       "Aloo samosa (1)",
+      "Bread",
       "Tea",
       "Milk",
       "Coffee"
      ],
      "dinner": [
-      "Choley kulcha",
+      "Chole kulcha",
       "Chilli paneer",
       "*Egg curry",
       "Carrot halwa",
@@ -2193,60 +2199,61 @@
     "Friday": {
      "breakfast": [
       "Plain paratha",
-      "Choley",
+      "Chole",
       "Daliya",
       "Curd",
       "*Boiled egg"
      ],
      "lunch": [
       "Roti",
-      "Chhota nutry aloo",
-      "Raitha",
+      "Malai kofta",
       "Rice",
       "Salad",
       "*Omelette",
       "Lemon juice"
      ],
      "snacks": [
-      "Veg puff (1)",
+      "Paneer pakoda",
+      "Bread",
       "Tea",
       "Milk",
       "Coffee"
      ],
      "dinner": [
-      "Tandoori roti",
-      "Raitha",
+      "Fried rice",
+      "Tomato sauce",
+      "*Egg gravy (egg curry token)",
+      "*Chicken gravy",
       "Rice",
-      "Paneer makhna",
-      "*Chicken dou pyaaza",
-      "*Omelette",
       "Gulab jamun"
      ]
     },
     "Saturday": {
      "breakfast": [
-      "Roti",
+      "Patta gobi paratha",
       "Bun maska",
       "Daliya",
       "*Boiled egg"
      ],
      "lunch": [
-      "Veg biriyani",
+      "Veg biryani",
       "Rice",
+      "Plain paratha",
       "Dal",
       "Salt lassi",
+      "Kabuli chole",
       "*Omelette",
-      "Kaala channa",
-      "Plain paratha",
-      "Raitha"
+      "Raita"
      ],
      "snacks": [
-      "Pakoda / bajji",
+      "Bread roll",
+      "Bread",
       "Tea",
-      "Coffee",
-      "Milk"
+      "Milk",
+      "Coffee"
      ],
      "dinner": [
+      "Roti",
       "Dry gobi tamatar",
       "Dal tadka",
       "Bread halwa",
@@ -2256,8 +2263,9 @@
     },
     "Sunday": {
      "breakfast": [
-      "Aloo paratha & tamatar chutney",
-      "Choley",
+      "Aloo paratha",
+      "Tamatar chutney",
+      "Chole",
       "Curd",
       "Daliya",
       "*Boiled egg"
@@ -2268,20 +2276,21 @@
       "Aloo capsicum",
       "Paneer kurma",
       "Salad",
-      "Raitha",
+      "Raita",
       "*Boiled egg",
-      "*Schezhwan chicken"
+      "*Chicken 65"
      ],
      "snacks": [
-      "Groundnut salad",
+      "Spring roll",
       "Tea",
-      "Coffee",
-      "Milk"
+      "Bread",
+      "Milk",
+      "Coffee"
      ],
      "dinner": [
       "Naan",
-      "Dal tadka",
-      "Raitha",
+      "Rajma masala",
+      "Raita",
       "Rice",
       "*Egg curry",
       "Moong dal halwa"
@@ -2304,10 +2313,15 @@
      "item": "Ice cream",
      "label": "Ice cream"
     },
+    "Friday": {
+     "meal": "dinner",
+     "item": "Chicken gravy",
+     "label": "Chicken gravy"
+    },
     "Sunday": {
      "meal": "lunch",
-     "item": "Schezhwan chicken",
-     "label": "Schezhwan chicken"
+     "item": "Chicken 65",
+     "label": "Chicken 65"
     }
    },
    "tokens": [
@@ -2336,23 +2350,17 @@
      "name": "Egg curry",
      "icon": "gravy",
      "match": [
-      "egg curry"
-     ]
-    },
-    {
-     "name": "Butter chicken",
-     "icon": "chicken",
-     "match": [
-      "butter chicken"
+      "egg curry",
+      "egg gravy"
      ]
     },
     {
      "name": "Chicken",
      "icon": "chicken",
      "match": [
-      "schezhwan chicken",
-      "dou pyaaza",
-      "do pyaza"
+      "butter chicken",
+      "chicken gravy",
+      "chicken 65"
      ]
     },
     {
@@ -2365,12 +2373,14 @@
     }
    ],
    "notes": [
-    "Give your feedback to the mess supervisor. The menu can change depending on stock in store.",
     "Egg, chicken and chilli gobi are given on token basis.",
+    "Book chicken, chilli gobi and paneer tokens by 5:30 pm the day before. Egg tokens: breakfast by 9 pm the day before, lunch by 9 am, dinner by 2 pm.",
+    "The hostel portal calls every chicken dish Chicken Gravy, and egg gravy is Egg Curry there.",
     "Banana on alternate days: karpuravalli, poovan, morris or red banana, depending on stock.",
-    "If groceries aren't available, the regular menu can't be followed. After 8:30 pm, if a listed item isn't available, noodles are given. If egg items aren't available, omelette is given."
+    "The menu can change depending on stock. After 8:30 pm, if a listed item isn't available, noodles are given. If egg items aren't available, an omelette is given.",
+    "Give your feedback to the mess supervisor."
    ],
-   "from": "2025-11-01"
+   "from": "2027-01-01"
   }
  },
  "announcements": [
