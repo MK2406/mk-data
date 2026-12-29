@@ -1,7 +1,7 @@
 {
  "app": "mk",
  "schema": 2,
- "version": 2026122901,
+ "version": 2026122902,
  "updated": "2026-12-29",
  "batch": "II MBA 2025-27 · PSG Institute of Management",
  "periods": [
@@ -3684,8 +3684,7 @@
      "c": "24GA07",
      "n": "Project Appraisal and Finance",
      "f": "Dr Nithya",
-     "r": "Trading Lab",
-     "sec": 2
+     "r": "Trading Lab"
     },
     "C&BM": {
      "c": "24GB01",
@@ -3900,12 +3899,18 @@
       4,
       [
        "BM",
-       "PAF2",
        "LM1"
       ]
      ],
      [
       5,
+      6,
+      [
+       "PAF"
+      ]
+     ],
+     [
+      7,
       9,
       [
        "PROJECT"
@@ -3925,7 +3930,6 @@
       2,
       2,
       [
-       "PAF1",
        "LM2",
        "PM"
       ]
@@ -3943,7 +3947,6 @@
       4,
       [
        "BM",
-       "PAF2",
        "LM1"
       ]
      ],
@@ -3957,6 +3960,13 @@
      ],
      [
       6,
+      6,
+      [
+       "PAF"
+      ]
+     ],
+     [
+      7,
       9,
       [
        "PROJECT"
@@ -3968,7 +3978,6 @@
       1,
       2,
       [
-       "PAF1",
        "LM2",
        "PM"
       ]
