@@ -16,5 +16,5 @@
 /*.woff2
   Cache-Control: public, max-age=31536000, immutable
 
-/shot-*
+/shot29-*
   Cache-Control: public, max-age=86400
